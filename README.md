@@ -1,4 +1,4 @@
-- 👋 Madelyn Harrington
+- 👋 Madelyn H
 - 😄 Pronouns: She/they
 
 <!---
